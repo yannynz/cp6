@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302294263523",
+    "project_id": "cp6f-3ca35",
+    "storage_bucket": "cp6f-3ca35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302294263523:android:d366ad172461a06b2c47d6",
+        "android_client_info": {
+          "package_name": "com.yannynz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFaWiZRu6_JdqBiSII09LYy_T1eKm-aU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
